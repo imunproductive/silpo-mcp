@@ -29,7 +29,7 @@ npx silpo-mcp
 З вихідного коду:
 
 ```bash
-git clone https://github.com/MIt9/silpo-mcp.git
+git clone https://github.com/imunproductive/silpo-mcp.git
 cd silpo-mcp
 npm install
 npm run build

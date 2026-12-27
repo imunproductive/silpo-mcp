@@ -208,7 +208,7 @@ async function geocode(
       countrycodes: "ua",
     }).toString();
   const res = await fetch(url, {
-    headers: { "user-agent": "silpo-mcp/1.0 (https://github.com/MIt9/silpo-mcp)" },
+    headers: { "user-agent": "silpo-mcp/1.0 (https://github.com/imunproductive/silpo-mcp)" },
   });
   if (!res.ok) throw new Error(`Geocoding failed: HTTP ${res.status}`);
   const data = (await res.json()) as Array<{
